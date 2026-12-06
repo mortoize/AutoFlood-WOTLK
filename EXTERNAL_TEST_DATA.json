@@ -1,0 +1,17 @@
+{
+  "description": "Read-only optional local validation inputs, not runtime dependencies. The input helper imports sibling primitive fixtures without calling verify/output. Portable engine/widget scenarios use the included fixture.",
+  "files": {
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\ElvUI\\Libraries\\Ace3\\LibStub\\LibStub.lua": "f378dd3e36f8c6cf6e72bdb79a41171649f59b07d6489ff3e7dab94403a2e9b1",
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\ElvUI\\Libraries\\Ace3\\CallbackHandler-1.0\\CallbackHandler-1.0.lua": "46c4676a11167cb7049dbedb5632b6b480731908695adad5c8d8b186f6b0447f",
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\ElvUI\\Libraries\\LibDataBroker\\LibDataBroker-1.1.lua": "f3d4758f2060215492c9764b1d7dc2a336826d4cd253cd54ff9ff7c6d78f04e2",
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\DBM-Core\\Libs\\LibDBIcon-1.0\\LibDBIcon-1.0.lua": "c8a71f19c39bcea8bfb802ea5adef41b30cad6a624dfd26efc994235feffd28d",
+    "D:\\WotLK\\Addons\\Development\\Mortoizes_Auctions\\Development\\test_input_focus.py": "58bc6ea38828af2ffcce8892b4ab2df454f6e471074aede5894eeea6afe3a7c3",
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\ElvUI_OptionsUI\\Libraries\\Ace3\\AceGUI-3.0\\AceGUI-3.0.lua": "f6a151fadebd6737ffbc4aa52dc99725f4c2bff9d4ddd43c70945a91522fbf4a",
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\ElvUI_OptionsUI\\Libraries\\Ace3\\AceGUI-3.0\\widgets\\AceGUIWidget-EditBox.lua": "c2917cf26dd26536f063374ff3766c065901c4c30763bb008389934190e6ce8d",
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\ElvUI\\Modules\\Skins\\Addons\\Ace3.lua": "88651620d9fbc9ea49958d16ced2566d78ab0bc5bff80a94d4f99f360d29d1a6",
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\ElvUI_OptionsUI\\Libraries\\Ace3\\AceConfig-3.0\\AceConfigRegistry-3.0\\AceConfigRegistry-3.0.lua": "47d1fd421d96755959caadb1cc9d8060d21da343b7a5f396948b6742f7210510",
+    "E:\\world of warcraft 3.3.5a hd\\Interface\\AddOns\\ElvUI_OptionsUI\\Libraries\\Ace3\\AceConfig-3.0\\AceConfigDialog-3.0\\AceConfigDialog-3.0.lua": "6b5e9f165d93b2ce5dcd7d57cc4bc2a50c6afe9ab3f14123024feb249c19eaed"
+  },
+  "client_root": "<external-local-fixture>/AddOns",
+  "live_client_tested": false
+}

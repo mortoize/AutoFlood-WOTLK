@@ -1,0 +1,19 @@
+## Interface: 30300
+## Title: |cff1784d1ElvUI|r Mortoize's |cffd7b56dAuto|r|cff76b8e7Flood|r
+## Notes: Periodic chat announcements with an ElvUI workspace. /maf
+## Author: Mortoize
+## Version: 0.1.0-beta5
+## X-Part-Of: ElvUI
+## X-Category: Chat
+## Dependencies: ElvUI
+## SavedVariables: MortoizesAutoFloodDB
+## SavedVariablesPerCharacter: MortoizesAutoFloodCharDB
+Core.lua
+Channels.lua
+Scheduler.lua
+Templates.lua
+Help.lua
+UI.lua
+ControlPanel.lua
+Options.lua
+Launcher.lua

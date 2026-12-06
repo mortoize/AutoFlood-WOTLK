@@ -1,0 +1,53 @@
+{
+  "addon": "Mortoizes_AutoFlood",
+  "repository": "mortoize/AutoFlood-WOTLK",
+  "version": "0.1.0-beta5",
+  "previous_version": "0.1.0-beta4",
+  "roots": [
+    "Mortoizes_AutoFlood"
+  ],
+  "main_toc": "Mortoizes_AutoFlood/Mortoizes_AutoFlood.toc",
+  "version_field": "Version",
+  "license_payload": "Mortoizes_AutoFlood/LICENSE",
+  "asset_name": "AutoFlood-WOTLK-{version}.zip",
+  "files": {
+    "Mortoizes_AutoFlood/Channels.lua": "Source/Mortoizes_AutoFlood/Channels.lua",
+    "Mortoizes_AutoFlood/ControlPanel.lua": "Source/Mortoizes_AutoFlood/ControlPanel.lua",
+    "Mortoizes_AutoFlood/Core.lua": "Source/Mortoizes_AutoFlood/Core.lua",
+    "Mortoizes_AutoFlood/Help.lua": "Source/Mortoizes_AutoFlood/Help.lua",
+    "Mortoizes_AutoFlood/LICENSE": "LICENSE",
+    "Mortoizes_AutoFlood/Launcher.lua": "Source/Mortoizes_AutoFlood/Launcher.lua",
+    "Mortoizes_AutoFlood/Media/Channel.tga": "Source/Mortoizes_AutoFlood/Media/Channel.tga",
+    "Mortoizes_AutoFlood/Media/Interval.tga": "Source/Mortoizes_AutoFlood/Media/Interval.tga",
+    "Mortoizes_AutoFlood/Media/Launcher.tga": "Source/Mortoizes_AutoFlood/Media/Launcher.tga",
+    "Mortoizes_AutoFlood/Media/Message.tga": "Source/Mortoizes_AutoFlood/Media/Message.tga",
+    "Mortoizes_AutoFlood/Media/Pause.tga": "Source/Mortoizes_AutoFlood/Media/Pause.tga",
+    "Mortoizes_AutoFlood/Media/Play.tga": "Source/Mortoizes_AutoFlood/Media/Play.tga",
+    "Mortoizes_AutoFlood/Media/Preview.tga": "Source/Mortoizes_AutoFlood/Media/Preview.tga",
+    "Mortoizes_AutoFlood/Media/Restart.tga": "Source/Mortoizes_AutoFlood/Media/Restart.tga",
+    "Mortoizes_AutoFlood/Media/Stop.tga": "Source/Mortoizes_AutoFlood/Media/Stop.tga",
+    "Mortoizes_AutoFlood/Mortoizes_AutoFlood.toc": "Source/Mortoizes_AutoFlood/Mortoizes_AutoFlood.toc",
+    "Mortoizes_AutoFlood/Options.lua": "Source/Mortoizes_AutoFlood/Options.lua",
+    "Mortoizes_AutoFlood/Scheduler.lua": "Source/Mortoizes_AutoFlood/Scheduler.lua",
+    "Mortoizes_AutoFlood/THIRD_PARTY_NOTICES.md": "THIRD_PARTY_NOTICES.md",
+    "Mortoizes_AutoFlood/Templates.lua": "Source/Mortoizes_AutoFlood/Templates.lua",
+    "Mortoizes_AutoFlood/UI.lua": "Source/Mortoizes_AutoFlood/UI.lua"
+  },
+  "tests": [
+    [
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "Development",
+      "-p",
+      "test_publication.py"
+    ],
+    [
+      "Development/test_addon.py"
+    ]
+  ],
+  "ci_dependencies": [],
+  "dependency_addons": [],
+  "release_notes": "Publication packaging release: documented source, explicit installer manifest, component notices, portable regression checks and automatic prereleases. Existing gameplay behavior and saved-data ownership are preserved."
+}
