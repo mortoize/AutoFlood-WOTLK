@@ -1,6 +1,6 @@
 # Mortoizes_AutoFlood — Deutsch
 
-> Dokumentation für Version `0.2.0-RC4` (RC-Vorabversion).
+> Dokumentation für Version `0.2.0-RC5` (RC-Vorabversion).
 
 - [Installation und Aktualisierungen](installation.md)
 - [Angefangen haben](start.md)
