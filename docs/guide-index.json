@@ -1,0 +1,47 @@
+{
+  "addon": "Mortoizes_AutoFlood",
+  "locales": [
+    "enUS",
+    "huHU",
+    "deDE",
+    "frFR",
+    "esES",
+    "esMX",
+    "ruRU",
+    "koKR",
+    "zhCN",
+    "zhTW"
+  ],
+  "chapters": [
+    {
+      "id": "installation"
+    },
+    {
+      "id": "start"
+    },
+    {
+      "id": "message"
+    },
+    {
+      "id": "channels"
+    },
+    {
+      "id": "timing"
+    },
+    {
+      "id": "commands"
+    },
+    {
+      "id": "troubleshooting"
+    },
+    {
+      "id": "templates"
+    },
+    {
+      "id": "controls"
+    },
+    {
+      "id": "localization"
+    }
+  ]
+}

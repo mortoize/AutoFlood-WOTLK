@@ -1,5 +1,6 @@
+local function __m(value) local L=_G["Mortoizes_AutoFlood_DocumentationLocale"];return L and L:Source(value)or value end
 local ADDON = ...
-local M = {name=ADDON or "Mortoizes_AutoFlood", version="0.1.0-beta5", maxBytes=255}
+local M = {name=ADDON or "Mortoizes_AutoFlood", version="0.2.0-RC4", maxBytes=255}
 MortoizesAutoFlood = M
 M.title = "Mortoize's |cffd7b56dAuto|r|cff76b8e7Flood|r"
 M.media = "Interface\\AddOns\\Mortoizes_AutoFlood\\Media\\"
@@ -130,7 +131,7 @@ function M:Command(text)
     elseif command=="channel" then local target;target,why=self:ParseTarget(rest);ok=target~=nil;if ok then self:SetDraft("target",target) end
     elseif command=="help" then self:OpenConfiguration("help")
     elseif command=="config" then self:OpenConfiguration("general")
-    elseif command=="info" then self:Print(self:StatusText().." | "..self:TargetLabel(self.char.draft.target).." | "..tostring(self.char.draft.interval).." s");self:Print(self.char.draft.message)
+    elseif command=="info" then self:Print(self:StatusText().." | "..self:TargetLabel(self.char.draft.target).." | "..tostring(self.char.draft.interval)..__m(" s"));self:Print(self.char.draft.message)
     else self:Print(self:T("Commands: /maf on, off, send, apply, pause, resume, restart, panel, message, channel, rate, info, help, config.","Parancsok: /maf on, off, send, apply, pause, resume, restart, panel, message, channel, rate, info, help, config.")) end
     if not ok then self:Print(self:Reason(why)) end
 end

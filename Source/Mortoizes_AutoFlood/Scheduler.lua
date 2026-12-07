@@ -9,7 +9,7 @@ function M:InitializeConditions()
 end
 function M:BuildCitySet()
     self.citySet={}
-    for zone in (self.conditions.cities or ""):gmatch("[^,\n]+") do local name=zone:match("^%s*(.-)%s*$"):lower();if name~="" then self.citySet[name]=true end end
+    for zone in (self.conditions.cities or ""):gmatch("[^,\n]+") do local name=zone:match("^%s*(.-)%s*$"):lower();if name~="" then self.citySet[name]=true;local native=self.NativeCityAlias and self:NativeCityAlias(name);if native then self.citySet[native:lower()]=true end end end
 end
 function M:SetCondition(key,value)
     if self.readOnly then return false,"FUTURE" end

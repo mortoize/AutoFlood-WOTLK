@@ -1,8 +1,9 @@
+local function __m(value) local L=_G["Mortoizes_AutoFlood_DocumentationLocale"];return L and L:Source(value)or value end
 local M=MortoizesAutoFlood
 local identity="Mortoizes_AutoFlood"
 function M:LauncherTooltip(tip)
     tip:AddLine(self.title);tip:AddLine(self:StatusText(),1,1,1,true)
-    if self.running and self.nextAt and self.phase=="RUNNING" then tip:AddLine(self:T("Next: ","Következő: ")..math.max(0,math.ceil(self.nextAt-GetTime())).." s",.46,.72,.91) end
+    if self.running and self.nextAt and self.phase=="RUNNING" then tip:AddLine(self:T("Next: ","Következő: ")..math.max(0,math.ceil(self.nextAt-GetTime()))..__m(" s"),.46,.72,.91) end
     tip:AddLine(self:T("Left: workspace | Right: quick menu","Bal: kezelőablak | Jobb: gyorsmenü"),.84,.71,.43)
     tip:AddLine(self:T("Alt-left: settings | Drag: move","Alt-bal: beállítások | Húzás: mozgatás"),.84,.71,.43)
 end

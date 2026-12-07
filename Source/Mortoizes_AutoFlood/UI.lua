@@ -1,3 +1,4 @@
+local function __m(value) local L=_G["Mortoizes_AutoFlood_DocumentationLocale"];return L and L:Source(value)or value end
 local M=MortoizesAutoFlood
 local U={fonts={},surfaces={},inputs=setmetatable({},{__mode="k"})};M.UI=U
 local function anchor(f,p,x,y,w,h)
@@ -276,8 +277,8 @@ function M:RefreshUI(force)
     for _,section in ipairs({f.templateSection,f.messageSection,f.channelSection,f.timingSection}) do section.mask:SetWidth(math.min(section:GetWidth()-10,section.caption:GetStringWidth()+47)) end
     f.rateLabel:SetText(self:T("Repeat every","Ismétlés"));f.rateSuffix:SetText(self:T("seconds (minimum 10)","másodpercenként (minimum 10)"));f.immediateText:SetText(self:T("Send immediately on Start","Első küldés indításkor"))
     local draft=self:Snapshot();local valid,why=self:Validate(draft);local resolved,targetWhy=self:ResolveTarget(draft.target)
-    f.bytes:SetText(#d.message.." / "..self.maxBytes..self:T(" UTF-8 bytes"," UTF-8 bájt")..(not valid and " |cffe9a091"..self:Reason(why).."|r" or ""))
-    f.preview:SetText(self:T("Draft preview: ","Vázlat előnézete: ")..d.message);f.channel:SetText(self:TargetLabel(d.target).."  v")
+    f.bytes:SetText(#d.message.." / "..self.maxBytes..self:T(" UTF-8 bytes"," UTF-8 bájt")..(not valid and __m(" |cffe9a091")..self:Reason(why)..__m("|r") or ""))
+    f.preview:SetText(self:T("Draft preview: ","Vázlat előnézete: ")..d.message);f.channel:SetText(self:TargetLabel(d.target)..__m("  v"))
     local countdown=self.running and self.phase=="RUNNING" and math.max(0,math.ceil((self.nextAt or GetTime())-GetTime()))
     f.status:SetText(self:StatusText()..(countdown and "\n"..self:T("Next: ","Következő: ")..countdown.." s" or not self.running and not resolved and "\n"..self:Reason(targetWhy) or ""))
     local receipt=self.lastRequest
@@ -298,7 +299,7 @@ end
 function M:PaintProgress(bar,label,compact)
     local narrow=compact and bar:GetWidth()<140
     if not self.running then
-        if compact then bar:Show();bar:SetStatusBarColor(.18,.18,.18,1);bar:SetValue(1);label:SetText(narrow and "Stop" or self:T("AutoFlood | Stopped","AutoFlood | Leállítva")) else bar:Hide() end
+        if compact then bar:Show();bar:SetStatusBarColor(.18,.18,.18,1);bar:SetValue(1);label:SetText(narrow and __m("Stop") or self:T("AutoFlood | Stopped","AutoFlood | Leállítva")) else bar:Hide() end
         return
     end
     bar:Show()
@@ -307,7 +308,7 @@ function M:PaintProgress(bar,label,compact)
     end
     local remaining=math.max(0,self.nextAt-GetTime());local ratio=1-remaining/self.active.interval
     bar:SetStatusBarColor(unpack(self.blue));bar:SetValue(math.max(0,math.min(1,ratio)))
-    label:SetText((narrow and "" or compact and "AutoFlood | " or self:T("Next announcement: ","A következő közzétételig: "))..math.ceil(remaining).." s")
+    label:SetText((narrow and "" or compact and "AutoFlood | " or self:T("Next announcement: ","A következő közzétételig: "))..math.ceil(remaining)..__m(" s"))
 end
 function M:RefreshProgress()
     local f=self.window;if f and f:IsShown() then self:PaintProgress(f.progress,f.progressLabel) end
