@@ -1,0 +1,5 @@
+# Message et liens
+
+Le message sortant est une ligne, jusqu'à 255 octets UTF-8 y compris le balisage hyperlien. L'éditeur enveloppe pour la lecture; Entrée supprime focus et n'envoie pas.  Texte vide, caractères de contrôle, UTF-8 invalide et messages plus longs sont rejetés sans troncation. Les caractères accentués hongrois utilisent plus d'un octet.
+
+Concentrez le champ de message, puis cliquez sur un élément, un sort, un artisanat ou un lien de réalisation.  Seul l'éditeur visible focalisé de cet addon reçoit le lien ; d'autres gestionnaires chat/link gardent leur comportement original. Un lien qui dépasserait la limite est rejeté dans son intégralité. L'aperçu montre le projet. En cours d'exécution, les modifications restent un brouillon jusqu'à l'application.  Envoyer utilise maintenant le message actif pendant l'exécution, ou le brouillon pendant l'arrêt. Les signes pour cent restent littéraux. Le texte est soumis par l'API chat, jamais exécuté en tant que commande macro ou slash.

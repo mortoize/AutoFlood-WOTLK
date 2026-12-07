@@ -1,0 +1,5 @@
+# Plantillas de mensajes guardadas
+
+Escribe tu mensaje, introduce un Nombre en plantillas de Mensaje y pulsa Guardar plantilla. Esto ahorra el texto exacto, incluyendo acentos UTF-8, signos por ciento e hipervínculos. Todos los personajes de esta cuenta WoW comparten una biblioteca de hasta 64 mensajes. Las bibliotecas antiguas se importan una vez cuando cada personaje entra; textos diferentes con el mismo nombre se mantienen bajo nombres numerados. Las importaciones conservan cada mensaje antiguo, incluso por encima del límite normal. Canal, intervalo y estado activo no se almacenan en una plantilla de texto. Un nombre puede contener hasta 64 bytes UTF-8.
+
+Elija una plantilla, luego Cargue para copiar su texto en el borrador. La selección por sí sola no la carga. Durante una carrera la vieja instantánea activa continúa hasta Apply. Carga y Guarda nunca empiezan a enviar. Reutilizar un nombre existente cambia el botón de Overwrite. Eliminar elimina sólo el texto guardado seleccionado; el borrador actual y el anuncio activo permanecen. Las bibliotecas sobreviven a iniciar sesión y recargar; los anuncios de ejecución no.

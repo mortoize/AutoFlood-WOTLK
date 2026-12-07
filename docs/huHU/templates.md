@@ -1,0 +1,5 @@
+# Mentett üzenetsablonok
+
+Írd meg az üzenetet, adj Nevet az Üzenetsablonok szakaszban, majd kattints a Sablon mentése gombra. A pontos szöveg mentődik, az UTF-8 ékezetekkel, százalékjelekkel és hyperlinkekkel együtt. A WoW-account minden karaktere közös, legfeljebb 64 névvel mentett üzenetet tartalmazó könyvtárat használ. A régi karakterkönyvtár belépéskor egyszer átkerül; azonos nevű, eltérő szövegek számozott néven megmaradnak. Az átvétel a normál korlát felett is megőrzi az összes régi üzenetet. Csatorna, időköz és futó állapot nem kerül a szövegsablonba. A név legfeljebb 64 UTF-8 bájt.
+
+Válassz sablont, majd a Betöltés másolja a szövegét a vázlatba. A kiválasztás önmagában nem tölt be. Futás közben a régi aktív pillanatkép folytatódik az Alkalmazásig. A betöltés és mentés nem indít küldést. Meglévő névnél a mentésgomb Felülírásra változik. A Törlés csak a kijelölt mentett szöveget veszi ki; az aktuális vázlat és aktív közlemény megmarad. A sablontár túléli a belépést és reloadot, a futás nem.
