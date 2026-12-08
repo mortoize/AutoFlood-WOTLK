@@ -1,6 +1,11 @@
 -- Generated from docs/messages.json; run Development/localization.py.
 local L=_G["Mortoizes_AutoFlood_DocumentationLocale"]
-L.catalogs["enUS"]={
+local factories={}
+setmetatable(L.catalogs,{__index=function(t,code)
+ local build=factories[code];if not build then return end
+ local value=build();factories[code]=nil;rawset(t,code,value);return value
+end})
+factories["enUS"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="Active message applied",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-left: settings | Drag: move",
  ["APPEARANCE_3907FA7F"]="Appearance",
@@ -123,8 +128,8 @@ L.catalogs["enUS"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="You are not in a party.",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="You are not in a raid.",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="Zones treated as cities (comma separated)",
-}
-L.catalogs["huHU"]={
+} end
+factories["huHU"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="Aktív üzenet alkalmazva",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-bal: beállítások | Húzás: mozgatás",
  ["APPEARANCE_3907FA7F"]="Megjelenés",
@@ -247,8 +252,8 @@ L.catalogs["huHU"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="Nem vagy partyban.",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="Nem vagy raidben.",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="Városként kezelt zónák (vesszővel elválasztva)",
-}
-L.catalogs["deDE"]={
+} end
+factories["deDE"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="Aktive Nachricht angewendet",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-links: Einstellungen | Ziehen: verschieben",
  ["APPEARANCE_3907FA7F"]="Aussehen",
@@ -371,8 +376,8 @@ L.catalogs["deDE"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="Du bist nicht in einer Partei.",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="Du bist nicht in einem Raid.",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="Als Städte behandelte Zonen (durch Kommas getrennt)",
-}
-L.catalogs["frFR"]={
+} end
+factories["frFR"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="Message actif appliqué",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-gauche : paramètres | Glisser : déplacer",
  ["APPEARANCE_3907FA7F"]="Apparence",
@@ -495,8 +500,8 @@ L.catalogs["frFR"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="Vous n'êtes pas dans une fête.",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="Vous n'êtes pas dans un raid.",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="Zones traitées comme des villes (séparées par des virgules)",
-}
-L.catalogs["esES"]={
+} end
+factories["esES"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="Mensaje activo aplicado",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-izquierda: configuración | Arrastrar: mover",
  ["APPEARANCE_3907FA7F"]="Apariencia",
@@ -619,8 +624,8 @@ L.catalogs["esES"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="No estás en una fiesta.",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="No estás en una redada.",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="Zonas tratadas como ciudades (separadas por comas)",
-}
-L.catalogs["esMX"]={
+} end
+factories["esMX"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="Mensaje activo aplicado",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-izquierda: configuración | Arrastrar: mover",
  ["APPEARANCE_3907FA7F"]="Apariencia",
@@ -743,8 +748,8 @@ L.catalogs["esMX"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="No estás en una fiesta.",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="No estás en una redada.",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="Zonas tratadas como ciudades (separadas por comas)",
-}
-L.catalogs["ruRU"]={
+} end
+factories["ruRU"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="Активное сообщение применено",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-левый: настройки | Перетащить: переместить",
  ["APPEARANCE_3907FA7F"]="Внешний вид",
@@ -867,8 +872,8 @@ L.catalogs["ruRU"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="Вы не в партии.",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="Вы не в рейде.",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="Зоны, рассматриваемые как города (через запятую)",
-}
-L.catalogs["koKR"]={
+} end
+factories["koKR"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="활성 메시지가 적용되었습니다.",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-왼쪽: 설정 | 드래그: 이동",
  ["APPEARANCE_3907FA7F"]="외관",
@@ -991,8 +996,8 @@ L.catalogs["koKR"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="당신은 파티에 참여하고 있지 않습니다.",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="당신은 습격 중이 아닙니다.",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="도시로 처리되는 구역(쉼표로 구분)",
-}
-L.catalogs["zhCN"]={
+} end
+factories["zhCN"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="已应用活动消息",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-左键：设置 |拖动：移动",
  ["APPEARANCE_3907FA7F"]="外观",
@@ -1115,8 +1120,8 @@ L.catalogs["zhCN"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="你没有参加聚会。",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="你没有参加突袭。",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="被视为城市的区域（逗号分隔）",
-}
-L.catalogs["zhTW"]={
+} end
+factories["zhTW"]=function()return {
  ["ACTIVE_MESSAGE_APPLIED_A16FAAD0"]="已應用活動訊息",
  ["ALT_LEFT_SETTINGS_DRAG_MOVE_A362FC95"]="Alt-左鍵：設定 |拖動：移動",
  ["APPEARANCE_3907FA7F"]="外觀",
@@ -1239,7 +1244,7 @@ L.catalogs["zhTW"]={
  ["YOU_ARE_NOT_IN_A_PARTY_41808CC0"]="你沒有參加聚會。",
  ["YOU_ARE_NOT_IN_A_RAID_4178FE3D"]="你沒有參加突襲。",
  ["ZONES_TREATED_AS_CITIES_COMMA_SEPARATED_A42AD849"]="被視為城市的區域（逗號分隔）",
-}
+} end
 L.englishIndex={
  [" (not joined)"]="NOT_JOINED_AB276700",
  [" UTF-8 bytes"]="UTF_8_BYTES_A3EDC33E",

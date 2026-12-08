@@ -68,6 +68,11 @@ function E:ToggleOptionsUI() self.toggleCount=(self.toggleCount or 0)+1;self.Lib
 def create_vm(source=SOURCE,initialize=True,native=False,pointer=False):
     lua=LuaRuntime(unpack_returned_tuples=True)
     lua.execute(BOOTSTRAP)
+    def load_documentation(name):
+        path=source.parent/str(name)/'GuideData.lua'
+        if not path.is_file():return False,'MISSING'
+        lua.execute(path.read_text('utf-8-sig'));return True
+    lua.globals().LoadAddOn=load_documentation
     lua.execute((ROOT/'Development/Fixtures/widgets.lua').read_text(encoding='utf-8-sig'))
     lua.execute(EXTRA)
     if pointer:lua.execute((ROOT/'Development/Fixtures/pointer.lua').read_text(encoding='utf-8-sig'))

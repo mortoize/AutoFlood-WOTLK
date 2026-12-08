@@ -1,6 +1,6 @@
 local function __m(value) local L=_G["Mortoizes_AutoFlood_DocumentationLocale"];return L and L:Source(value)or value end
 local ADDON = ...
-local M = {name=ADDON or "Mortoizes_AutoFlood", version="0.2.0-RC5", maxBytes=255}
+local M = {name=ADDON or "Mortoizes_AutoFlood", version="0.2.0-RC6", maxBytes=255}
 MortoizesAutoFlood = M
 M.title = "Mortoize's |cffd7b56dAuto|r|cff76b8e7Flood|r"
 M.media = "Interface\\AddOns\\Mortoizes_AutoFlood\\Media\\"

@@ -2,7 +2,7 @@
 ## Title: |cff1784d1ElvUI|r Mortoize's |cffd7b56dAuto|r|cff76b8e7Flood|r
 ## Notes: Periodic chat announcements with an ElvUI workspace. /maf
 ## Author: Mortoize
-## Version: 0.2.0-RC5
+## Version: 0.2.0-RC6
 ## X-Part-Of: ElvUI
 ## X-Category: Chat
 ## Dependencies: ElvUI

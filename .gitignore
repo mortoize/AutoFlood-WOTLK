@@ -204,3 +204,12 @@
 !/publication-manifest.json
 !/release-manifest.json
 !/requirements-ci.txt
+
+# Explicit public inputs for the local performance RC.
+!/Development/
+!/Development/lazy_localization.py
+!/Development/test_lazy_documentation.py
+!/Source/
+!/Source/Mortoizes_AutoFlood_Documentation/
+!/Source/Mortoizes_AutoFlood_Documentation/GuideData.lua
+!/Source/Mortoizes_AutoFlood_Documentation/Mortoizes_AutoFlood_Documentation.toc
