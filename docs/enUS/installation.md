@@ -7,6 +7,7 @@ Close WoW completely. Extract all folders below directly into `Interface/AddOns`
 Addon folders:
 
 - `Mortoizes_AutoFlood`
+- `Mortoizes_AutoFlood_Documentation`
 
 Back up SavedVariables with the client closed before an update. Primary stored variables: MortoizesAutoFloodDB, MortoizesAutoFloodCharDB. Preserve module folders and old settings; do not overwrite WTF with someone else's files.
 

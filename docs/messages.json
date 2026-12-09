@@ -1476,6 +1476,42 @@
       "koKR": "지원되는 언어 코드를 외부 전투에서 사용 하 여 언어 변경 하기 전에 어떤 활성 작업 완료.",
       "zhCN": "在战斗之外使用一个支持的语言代码,并在改变语言之前完成任何主动操作.",
       "zhTW": "在戰鬥之外使用一個支援的語言程式碼,並在改變語言之前完成任何主動操作."
+    },
+    "DESIGN_3EF4FE32D5": {
+      "enUS": "Right click: settings",
+      "huHU": "Jobb kattintás: beállítások",
+      "deDE": "Rechtsklick: Einstellungen",
+      "frFR": "Clic droit : paramètres",
+      "esES": "Clic derecho: ajustes",
+      "esMX": "Clic derecho: ajustes",
+      "ruRU": "Правая кнопка: настройки",
+      "koKR": "오른쪽 클릭: 설정",
+      "zhCN": "右键：设置",
+      "zhTW": "右鍵：設定"
+    },
+    "DESIGN_2AD46F1D68": {
+      "enUS": "Left: workspace | Right: settings",
+      "huHU": "Bal: kezelőablak | Jobb: beállítások",
+      "deDE": "Links: Arbeitsfenster | Rechts: Einstellungen",
+      "frFR": "Gauche : fenêtre | Droite : paramètres",
+      "esES": "Izquierda: ventana | Derecha: ajustes",
+      "esMX": "Izquierda: ventana | Derecha: ajustes",
+      "ruRU": "Левая: окно | Правая: настройки",
+      "koKR": "왼쪽: 작업 창 | 오른쪽: 설정",
+      "zhCN": "左键：工作窗口 | 右键：设置",
+      "zhTW": "左鍵：工作視窗 | 右鍵：設定"
+    },
+    "DESIGN_15680E08A9": {
+      "enUS": "Left: workspace. Right: settings. Alt-left: settings. Drag release never starts sending.",
+      "huHU": "Bal: kezelőablak. Jobb: beállítások. Alt-bal: beállítások. Húzás vége soha nem indít küldést.",
+      "deDE": "Links: Arbeitsfenster. Rechts: Einstellungen. Alt-links: Einstellungen. Loslassen nach Ziehen startet keinen Versand.",
+      "frFR": "Gauche : fenêtre. Droite : paramètres. Alt-gauche : paramètres. Relâcher après un déplacement ne lance aucun envoi.",
+      "esES": "Izquierda: ventana. Derecha: ajustes. Alt-izquierda: ajustes. Soltar tras arrastrar nunca inicia el envío.",
+      "esMX": "Izquierda: ventana. Derecha: ajustes. Alt-izquierda: ajustes. Soltar tras arrastrar nunca inicia el envío.",
+      "ruRU": "Левая: окно. Правая: настройки. Alt-левая: настройки. Отпускание после перетаскивания не запускает отправку.",
+      "koKR": "왼쪽: 작업 창. 오른쪽: 설정. Alt-왼쪽: 설정. 드래그 후 놓아도 전송은 시작되지 않습니다.",
+      "zhCN": "左键：工作窗口。右键：设置。Alt-左键：设置。拖动后松开不会开始发送。",
+      "zhTW": "左鍵：工作視窗。右鍵：設定。Alt-左鍵：設定。拖曳後放開不會開始傳送。"
     }
   },
   "sourceIndex": {
@@ -1716,7 +1752,18 @@
     "The language is saved. Reload the interface to refresh already open windows.": "RELOAD",
     "A nyelv mentve. A már megnyitott ablakok frissítéséhez töltsd újra a felületet.": "RELOAD",
     "Use a supported language code outside combat and finish any active operation before changing language.": "LANGUAGE_BUSY",
-    "Támogatott nyelvkódot adj meg, és nyelvváltás előtt fejezd be a harcot vagy az aktív műveletet.": "LANGUAGE_BUSY"
+    "Támogatott nyelvkódot adj meg, és nyelvváltás előtt fejezd be a harcot vagy az aktív műveletet.": "LANGUAGE_BUSY",
+    "Right click: settings": "DESIGN_3EF4FE32D5",
+    "Jobb kattintás: beállítások": "DESIGN_3EF4FE32D5",
+    "Left: workspace | Right: settings": "DESIGN_2AD46F1D68",
+    "Bal: kezelőablak | Jobb: beállítások": "DESIGN_2AD46F1D68",
+    "Left: workspace. Right: settings. Alt-left: settings. Drag release never starts sending.": "DESIGN_15680E08A9",
+    "Bal: kezelőablak. Jobb: beállítások. Alt-bal: beállítások. Húzás vége soha nem indít küldést.": "DESIGN_15680E08A9"
   },
-  "translation_notes": "Existing Hungarian retained. Additional locales use build-time machine translation with protected names, commands and format tokens. Addons and CI have no translation-service dependency."
+  "translation_notes": "Existing Hungarian retained. Additional locales use build-time machine translation with protected names, commands and format tokens. Addons and CI have no translation-service dependency.",
+  "reviewed_hungarian": [
+    "DESIGN_3EF4FE32D5",
+    "DESIGN_2AD46F1D68",
+    "DESIGN_15680E08A9"
+  ]
 }

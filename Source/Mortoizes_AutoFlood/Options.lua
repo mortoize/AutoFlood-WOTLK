@@ -92,7 +92,7 @@ function M:InstallOptions()
                 launcher=section("Launcher","Launcher",1,{
                     visible={type="toggle",order=1,name=name("Show minimap button","Minimapgomb megjelenítése"),disabled=function() return M.readOnly end,
                         get=function() return not M.char.minimap.hide end,set=function(_,v) M:SetLauncherVisible(v) end},
-                    actions={type="description",order=2,width="full",name=name("Left: workspace. Right: quick menu. Alt-left: settings. Drag release never starts sending.","Bal: kezelőablak. Jobb: gyorsmenü. Alt-bal: beállítások. Húzás vége soha nem indít küldést.")}
+                    actions={type="description",order=2,width="full",name=name("Left: workspace. Right: settings. Alt-left: settings. Drag release never starts sending.","Bal: kezelőablak. Jobb: beállítások. Alt-bal: beállítások. Húzás vége soha nem indít küldést.")}
                 }),
                 strip=section("Control strip","Vezérlőcsík",2,{
                     visible={type="toggle",order=1,name=name("Show control strip","Vezérlőcsík megjelenítése"),disabled=function() return M.readOnly end,get=function() return M.char.showControlPanel end,set=function(_,v) M:ToggleControlPanel(v) end},

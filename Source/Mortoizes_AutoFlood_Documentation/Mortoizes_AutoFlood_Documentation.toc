@@ -1,6 +1,6 @@
 ## Interface: 30300
-## Title: Mortoizes_AutoFlood - Documentation
-## Version: 0.2.0-RC6
+## Title: |cff1784d1ElvUI|r |cff76b8e7Mortoize's|r |cffd7b56dAutoFlood|r - Documentation
+## Version: 0.2.1
 ## Dependencies: Mortoizes_AutoFlood
 ## LoadOnDemand: 1
 GuideData.lua

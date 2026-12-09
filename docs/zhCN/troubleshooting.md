@@ -1,6 +1,6 @@
 # 外观和排除出问题
 
-启动器使用原始的 Mortoize 艺术作品。 左键点击切换工作空间, 右键点击打开快速菜单, Alt- left 打开 ElvUI 设置。 Dragging 不激活点击。 LibDataBroker 显示可以曝光相同的动作。 如果没有装入 LibDBIcon, 附加符会提供自己的迷你映射按钮而不添加依赖性 。
+启动器使用原始的 Mortoize 艺术作品。 左键点击切换工作空间, 右键点击打开设置, Alt- left 打开 ElvUI 设置。 Dragging 不激活点击。 LibDataBroker 显示可以曝光相同的动作。 如果没有装入 LibDBIcon, 附加符会提供自己的迷你映射按钮而不添加依赖性 。
 
 将工作空间头拖到战斗外或使用 AutoFlood ElvUI 移动者,字体和皮肤来自您 ElvUI profile; 命名的段落为金色并有焦点的输入具有持久的蓝色边框和本地闪烁的护栏。 常规设置允许您选择 HU 。/EN; 帮助语言和搜索保留在每个读者页上。
 

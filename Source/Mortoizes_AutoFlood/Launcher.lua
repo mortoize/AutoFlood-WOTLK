@@ -4,7 +4,7 @@ local identity="Mortoizes_AutoFlood"
 function M:LauncherTooltip(tip)
     tip:AddLine(self.title);tip:AddLine(self:StatusText(),1,1,1,true)
     if self.running and self.nextAt and self.phase=="RUNNING" then tip:AddLine(self:T("Next: ","Következő: ")..math.max(0,math.ceil(self.nextAt-GetTime()))..__m(" s"),.46,.72,.91) end
-    tip:AddLine(self:T("Left: workspace | Right: quick menu","Bal: kezelőablak | Jobb: gyorsmenü"),.84,.71,.43)
+    tip:AddLine(self:T("Left: workspace | Right: settings","Bal: kezelőablak | Jobb: beállítások"),.84,.71,.43)
     tip:AddLine(self:T("Alt-left: settings | Drag: move","Alt-bal: beállítások | Húzás: mozgatás"),.84,.71,.43)
 end
 function M:RefreshBroker()
@@ -15,27 +15,11 @@ function M:LauncherClick(button,mouse)
     local alt,shift,ctrl=IsAltKeyDown(),IsShiftKeyDown(),IsControlKeyDown()
     if shift or ctrl then return end
     if mouse=="LeftButton" then if alt then self:OpenConfiguration("general") else self:ToggleUI() end
-    elseif mouse=="RightButton" and not alt then self:QuickMenu(button) end
+    elseif mouse=="RightButton" and not alt then self:OpenConfiguration("general") end
 end
 function M:QuickMenu(owner)
-    if self.quickMenu and self.quickMenu:IsShown() then self.quickMenu:Hide();return end
-    self:CloseChoices()
-    if not self.quickMenu then
-        local f=CreateFrame("Frame","MortoizesAutoFloodQuickMenu",UIParent);self.quickMenu=f;self:Skin(f);f:SetSize(228,172);f:SetFrameStrata("FULLSCREEN_DIALOG");f:SetClampedToScreen(true)
-        f:EnableMouse(true)
-        local specs={
-            {"Open workspace","Kezelőablak",function() M:ToggleUI(true) end},
-            {"Control strip","Vezérlőcsík",function() M:ToggleControlPanel() end},
-            {"Stop sending","Küldés leállítása",function() M:Stop() end},
-            {"Settings","Beállítások",function() M:OpenConfiguration("general") end},
-            {"Help","Súgó",function() M:OpenConfiguration("help") end}
-        }
-        f.buttons={}
-        for i,spec in ipairs(specs) do local s=spec;local b=self:Button(f,self:T(s[1],s[2]),212,function() f:Hide();s[3]() end);b:SetPoint("TOPLEFT",8,-8-(i-1)*32);b.mafEn,b.mafHu=s[1],s[2];f.buttons[#f.buttons+1]=b end
-        UISpecialFrames[#UISpecialFrames+1]=f:GetName()
-    end
-    for _,b in ipairs(self.quickMenu.buttons) do b:SetText(self:T(b.mafEn,b.mafHu)) end
-    self.quickMenu:ClearAllPoints();self.quickMenu:SetPoint("TOPRIGHT",owner or UIParent,"BOTTOMRIGHT",0,-4);self.quickMenu:Show()
+    if self.quickMenu then self.quickMenu:Hide() end
+    return self:OpenConfiguration("general")
 end
 function M:StyleLauncher(button)
     if not button or not button.icon then return end

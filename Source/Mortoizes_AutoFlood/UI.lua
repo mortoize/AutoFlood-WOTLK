@@ -23,6 +23,7 @@ function M:Button(parent,text,w,callback)
     b:EnableMouse(true);b:RegisterForClicks("LeftButtonUp");b:SetFrameStrata(parent:GetFrameStrata());b:SetFrameLevel(parent:GetFrameLevel()+3)
     self.E:GetModule("Skins"):HandleButton(b)
     local fs=b:GetFontString();if fs then self:Font(fs);U.fonts[#U.fonts+1]=fs end
+    local L=_G["Mortoizes_AutoFlood_DocumentationLocale"];if L then L:FitButton(b)end
     b:SetScript("OnClick",callback);return b
 end
 function M:ButtonEnabled(button,on)

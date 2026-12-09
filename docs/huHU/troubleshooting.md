@@ -1,6 +1,6 @@
 # Megjelenés és hibaelhárítás
 
-A launcher saját Mortoize grafikát használ. Bal kattintás: kezelőablak; jobb: gyorsmenü; Alt-bal: ElvUI-beállítások. Húzás nem aktivál kattintást. LibDataBroker megjelenítő ugyanezeket a műveleteket kínálhatja. LibDBIcon nélkül saját minimapgombot ad, további függőség nélkül.
+A launcher saját Mortoize grafikát használ. Bal kattintás: kezelőablak; jobb: beállítások; Alt-bal: ElvUI-beállítások. Húzás nem aktivál kattintást. LibDataBroker megjelenítő ugyanezeket a műveleteket kínálhatja. LibDBIcon nélkül saját minimapgombot ad, további függőség nélkül.
 
 Harcon kívül húzhatod az ablak fejlécét, vagy használhatod az AutoFlood ElvUI movert. A font és skin az ElvUI profilból jön; a címes szakaszok aranyszínűek, a fókuszált mezőt tartós kék keret és a natív villogó kurzor jelzi. Az általános beállításokban HU/EN választható; a súgó nyelve és keresője minden olvasóoldalon megmarad.
 

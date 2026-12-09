@@ -40,7 +40,7 @@ SCENARIOS=[
  ('unknown and stale chat errors cannot pause a run',"M.char.draft.message='one';M:Start();M:ObserveError('Unrelated failure');assert(M.phase=='RUNNING');now=104;M:ObserveError(ERR_CHAT_THROTTLED);assert(M.phase=='RUNNING');Advance(300);assert(#sent==2)"),
  ('unconfirmed echo does not trigger retries',"M.char.draft.message='one';M:Start();Advance(30);assert(#sent==1 and not M.lastRequest.echo);Advance(29);assert(#sent==1);Advance(1);assert(#sent==2)"),
  ('opaque workspace blocks clicks through empty areas',"M:ToggleUI(true);assert(M.window:IsMouseEnabled());assert(not M.window.messageSection:IsMouseEnabled());assert(not M.window.channelSection:IsMouseEnabled());assert(not M.window.timingSection:IsMouseEnabled())"),
- ('quick menu captures pointer without starting chat',"M:QuickMenu(M.fallbackButton);assert(M.quickMenu:IsShown() and M.quickMenu:IsMouseEnabled());assert(#sent==0);M:CloseChoices();assert(not M.quickMenu:IsShown())"),
+ ('legacy launcher menu opens settings without starting chat',"M:QuickMenu(M.fallbackButton);assert(not M.quickMenu and M.E.lastGroup[3]=='general');assert(#sent==0);M:CloseChoices();assert(not M.quickMenu)"),
 ]
 
 def run(source,native=False):

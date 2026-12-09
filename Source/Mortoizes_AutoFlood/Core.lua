@@ -1,8 +1,8 @@
 local function __m(value) local L=_G["Mortoizes_AutoFlood_DocumentationLocale"];return L and L:Source(value)or value end
 local ADDON = ...
-local M = {name=ADDON or "Mortoizes_AutoFlood", version="0.2.0-RC6", maxBytes=255}
+local M = {name=ADDON or "Mortoizes_AutoFlood", version="0.2.1", maxBytes=255}
 MortoizesAutoFlood = M
-M.title = "Mortoize's |cffd7b56dAuto|r|cff76b8e7Flood|r"
+M.title = "|cff76b8e7Mortoize's|r |cffd7b56dAutoFlood|r"
 M.media = "Interface\\AddOns\\Mortoizes_AutoFlood\\Media\\"
 M.gold, M.blue = {215/255,181/255,109/255,1}, {118/255,184/255,231/255,1}
 M.E = ElvUI and ElvUI[1]

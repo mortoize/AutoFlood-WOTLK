@@ -7,6 +7,7 @@
 Папки аддонов:
 
 - `Mortoizes_AutoFlood`
+- `Mortoizes_AutoFlood_Documentation`
 
 Резервное копирование сохраненных переменных с клиентом, закрытым перед обновлением. Основные хранимые переменные: MortoizesAutoFloodDB, MortoizesAutoFloodCharDB. Сохраните папки модулей и старые настройки; не перезаписывайте WTF с чужими файлами.
 
