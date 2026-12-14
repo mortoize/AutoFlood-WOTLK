@@ -1,6 +1,6 @@
 # Mortoizes_AutoFlood — 简体中文
 
-> 版本 `0.2.1` 文档（稳定版本）。
+> Documentation for version `0.2.2-RC1` (RC prerelease).
 
 - [安装和更新](installation.md)
 - [开始](start.md)

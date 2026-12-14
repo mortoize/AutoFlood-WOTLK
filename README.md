@@ -14,7 +14,7 @@
 
 **Schedule reusable chat messages with clear timing, channel choices and explicit start/stop controls.**
 
-[Download](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.1/AutoFlood-WOTLK-0.2.1.zip) · [Documentation](docs/README.md) · [Report an issue](https://github.com/mortoize/AutoFlood-WOTLK/issues) · [Support development](https://buymeacoffee.com/mortoize)
+[Download](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.2-RC1/AutoFlood-WOTLK-0.2.2-RC1.zip) · [Documentation](docs/README.md) · [Report an issue](https://github.com/mortoize/AutoFlood-WOTLK/issues) · [Support development](https://buymeacoffee.com/mortoize)
 
 [Features](#features) · [Quick start](#quick-start) · [Install](#install-and-update) · [Languages](#documentation-and-languages) · [Help](#help-and-support)
 
@@ -39,9 +39,9 @@
 **Original World of Warcraft 3.3.5a · build 12340 · Interface 30300 · Lua 5.1.**
 
 <!-- installer-download:start -->
-**Download the installable ZIP:** [AutoFlood-WOTLK-0.2.1.zip](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.1/AutoFlood-WOTLK-0.2.1.zip)
+**Download the installable RC ZIP:** [AutoFlood-WOTLK-0.2.2-RC1.zip](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.2-RC1/AutoFlood-WOTLK-0.2.2-RC1.zip)
 
-Current version: **0.2.1** — stable release. [Release notes and SHA256 checksums](https://github.com/mortoize/AutoFlood-WOTLK/releases/tag/v0.2.1). Use this installer; GitHub's automatic **Source code (zip)** archive is the development checkout.
+Current candidate: **0.2.2-RC1** — RC prerelease. [Release notes and SHA256 checksums](https://github.com/mortoize/AutoFlood-WOTLK/releases/tag/v0.2.2-RC1). Use the installer ZIP; GitHub's automatic source archive is for development.
 <!-- installer-download:end -->
 
 Close WoW completely, extract every addon folder from the ZIP directly into `Interface/AddOns`, enable the addon and its dependencies, then restart the entire client. Keep your own WTF/SavedVariables when updating.
