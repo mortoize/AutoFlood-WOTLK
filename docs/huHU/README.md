@@ -1,6 +1,6 @@
 # Mortoizes_AutoFlood — Magyar
 
-> Documentation for version `0.2.2-RC1` (RC prerelease).
+> A `0.2.2-RC1` verzió dokumentációja (RC előzetes kiadás).
 
 - [Telepítés és frissítés](installation.md)
 - [Kezdés](start.md)
