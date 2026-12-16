@@ -62,7 +62,7 @@ function E:CreateMover(parent,name)
 end
 function E:SaveMoverPosition(name) self.savedMover=name end
 function E:UpdateMedia() end
-function E:ToggleOptionsUI() self.toggleCount=(self.toggleCount or 0)+1;self.Libs.AceConfigDialog={OpenFrames={ElvUI={}},SelectGroup=function(_,...) E.lastGroup={...} end} end
+function E:MortoizeOpenOptions() self.toggleCount=(self.toggleCount or 0)+1;self.Libs.AceConfigDialog={OpenFrames={ElvUI={}},SelectGroup=function(_,...) E.lastGroup={...} end} end
 '''
 
 def create_vm(source=SOURCE,initialize=True,native=False,pointer=False):

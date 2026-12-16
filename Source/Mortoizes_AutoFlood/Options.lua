@@ -1,3 +1,8 @@
+-- Select only at the native constructor boundary; base retains its semantic kind.
+local function MortoizeNativeWidget(gui,kind)
+ if gui and gui.GetWidgetVersion and gui:GetWidgetVersion(kind..'-ElvUI')then return kind..'-ElvUI'end
+ return kind
+end
 local M=MortoizesAutoFlood
 local leases=setmetatable({},{__mode="k"})
 local owners=setmetatable({},{__mode="k"})
@@ -19,7 +24,7 @@ function M:DesignWidgets()
     local gui=LibStub("AceGUI-3.0",true);if not gui then return end
     if not gui:GetWidgetVersion("MAFInput") then
         gui:RegisterWidgetType("MAFInput",function()
-            local w=gui:Create("EditBox");w.type="MAFInput"
+            local w=gui:Create(MortoizeNativeWidget(gui,"EditBox"));w.type="MAFInput"
             local acquire,release,disabled=w.OnAcquire,w.OnRelease,w.SetDisabled
             local function style() M:StyleInput(w.editbox,w.editbox.backdrop,function() return w.mafAcquired and not w.mafDisabled end) end
             w.OnAcquire=function(self) acquire(self);self.mafAcquired=true;self.mafDisabled=false;style() end
@@ -130,7 +135,7 @@ function M:OpenConfiguration(page)
     page=page or "general"
     if InCombatLockdown() then self.pendingConfig=page;self:Print(self:Reason("COMBAT"));return end
     local E=self.E;local dialog=E.Libs and E.Libs.AceConfigDialog
-    if not (dialog and dialog.OpenFrames and dialog.OpenFrames.ElvUI) then E:ToggleOptionsUI() end
+    if not (dialog and dialog.OpenFrames and dialog.OpenFrames.ElvUI) then E:MortoizeOpenOptions() end
     self:InstallOptions();dialog=E.Libs and E.Libs.AceConfigDialog
     if dialog and dialog.SelectGroup then dialog:SelectGroup("ElvUI","mortoizesAutoFlood",page) end
 end
