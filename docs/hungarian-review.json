@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "policy": "wotlk-hungarian-localization/2026-12-26",
+  "reviewed_messages": {
+    "LAUNCHER_22614ACE": {
+      "enUS": "Launcher",
+      "huHU": "Gyorsgomb",
+      "audit_id": "HU-292",
+      "category": "untranslated_operation"
+    }
+  },
+  "excluded_source_literals": {},
+  "native_aliases": []
+}

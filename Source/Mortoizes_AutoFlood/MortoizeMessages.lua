@@ -1,5 +1,6 @@
 -- Generated from docs/messages.json; run Development/localization.py.
 local L=_G["Mortoizes_AutoFlood_DocumentationLocale"]
+L.reviewedHungarian={["DESIGN_15680E08A9"]=true,["DESIGN_2AD46F1D68"]=true,["DESIGN_3EF4FE32D5"]=true,["LAUNCHER_22614ACE"]=true}
 local factories={}
 setmetatable(L.catalogs,{__index=function(t,code)
  local build=factories[code];if not build then return end
@@ -174,7 +175,7 @@ factories["huHU"]=function()return {
  ["LANGUAGE"]="Nyelv",
  ["LANGUAGE_AUTO"]="Kliens nyelvének követése",
  ["LANGUAGE_BUSY"]="Támogatott nyelvkódot adj meg, és nyelvváltás előtt fejezd be a harcot vagy az aktív műveletet.",
- ["LAUNCHER_22614ACE"]="Launcher",
+ ["LAUNCHER_22614ACE"]="Gyorsgomb",
  ["LEFT_WORKSPACE_RIGHT_QUICK_MENU_7E572835"]="Bal: kezelőablak | Jobb: gyorsmenü",
  ["LEFT_WORKSPACE_RIGHT_QUICK_MENU_ALT_LEFT_SETTINGS_DR_8960309C"]="Bal: kezelőablak. Jobb: gyorsmenü. Alt-bal: beállítások. Húzás vége soha nem indít küldést.",
  ["LOAD_8A6BDB6B"]="Betöltés",
@@ -1492,6 +1493,7 @@ L.sourceIndex={
  ["Fut"]="RUNNING_F4CCAE29",
  ["General"]="GENERAL_C910D474",
  ["Guide"]="GUIDE",
+ ["Gyorsgomb"]="LAUNCHER_22614ACE",
  ["Height (18-48)"]="HEIGHT_18_48_E860387B",
  ["Help"]="HELP",
  ["Help will open after combat."]="DEFERRED",

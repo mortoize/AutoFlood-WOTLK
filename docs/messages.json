@@ -495,7 +495,7 @@
     },
     "LAUNCHER_22614ACE": {
       "enUS": "Launcher",
-      "huHU": "Launcher",
+      "huHU": "Gyorsgomb",
       "deDE": "Launcher",
       "frFR": "Lanceur",
       "esES": "Lanzador",
@@ -1758,12 +1758,14 @@
     "Left: workspace | Right: settings": "DESIGN_2AD46F1D68",
     "Bal: kezelőablak | Jobb: beállítások": "DESIGN_2AD46F1D68",
     "Left: workspace. Right: settings. Alt-left: settings. Drag release never starts sending.": "DESIGN_15680E08A9",
-    "Bal: kezelőablak. Jobb: beállítások. Alt-bal: beállítások. Húzás vége soha nem indít küldést.": "DESIGN_15680E08A9"
+    "Bal: kezelőablak. Jobb: beállítások. Alt-bal: beállítások. Húzás vége soha nem indít küldést.": "DESIGN_15680E08A9",
+    "Gyorsgomb": "LAUNCHER_22614ACE"
   },
   "translation_notes": "Existing Hungarian retained. Additional locales use build-time machine translation with protected names, commands and format tokens. Addons and CI have no translation-service dependency.",
   "reviewed_hungarian": [
-    "DESIGN_3EF4FE32D5",
+    "DESIGN_15680E08A9",
     "DESIGN_2AD46F1D68",
-    "DESIGN_15680E08A9"
+    "DESIGN_3EF4FE32D5",
+    "LAUNCHER_22614ACE"
   ]
 }
