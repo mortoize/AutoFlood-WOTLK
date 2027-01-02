@@ -1,4 +1,4 @@
-> Current release candidate: `0.2.5-RC1`. Hungarian localization repaired and checked in Lua 5.1 and LuaJIT. Native rendering and live raid/server acceptance remain separate.
+> Stable release 0.2.5.
 
 <div align="center">
 
@@ -16,7 +16,7 @@
 
 **Schedule reusable chat messages with clear timing, channel choices and explicit start/stop controls.**
 
-[Download](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.5-RC1/AutoFlood-WOTLK-0.2.5-RC1.zip) · [Documentation](docs/README.md) · [Report an issue](https://github.com/mortoize/AutoFlood-WOTLK/issues) · [Support development](https://buymeacoffee.com/mortoize)
+[Download](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.5/AutoFlood-WOTLK-0.2.5.zip) · [Documentation](docs/README.md) · [Report an issue](https://github.com/mortoize/AutoFlood-WOTLK/issues) · [Support development](https://buymeacoffee.com/mortoize)
 
 [Features](#features) · [Quick start](#quick-start) · [Install](#install-and-update) · [Languages](#documentation-and-languages) · [Help](#help-and-support)
 
@@ -41,9 +41,9 @@
 **Original World of Warcraft 3.3.5a · build 12340 · Interface 30300 · Lua 5.1.**
 
 <!-- installer-download:start -->
-**Download the installable RC ZIP:** [AutoFlood-WOTLK-0.2.2-RC1.zip](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.5-RC1/AutoFlood-WOTLK-0.2.5-RC1.zip)
+**Stable installer** [AutoFlood-WOTLK-0.2.5.zip](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.5/AutoFlood-WOTLK-0.2.5.zip)
 
-Current candidate: **0.2.2-RC1** — RC prerelease. [Release notes and SHA256 checksums](https://github.com/mortoize/AutoFlood-WOTLK/releases/tag/v0.2.2-RC1). Use the installer ZIP; GitHub's automatic source archive is for development.
+[Release notes and SHA256 checksums](https://github.com/mortoize/AutoFlood-WOTLK/releases/tag/v0.2.5)
 <!-- installer-download:end -->
 
 Close WoW completely, extract every addon folder from the ZIP directly into `Interface/AddOns`, enable the addon and its dependencies, then restart the entire client. Keep your own WTF/SavedVariables when updating.

@@ -1,15 +1,15 @@
 # AutoFlood-WOTLK
 
-> A `0.2.0-RC5` verzió dokumentációja (RC előkiadás).
+> A 0.2.5 stabil verzió dokumentációja.
 
 Controlled, rate-limited chat templates with explicit start and stop.
 
-Original WoW 3.3.5a / build 12340 / Interface 30300 / Lua 5.1. Verzió: 0.1.0-beta5.
+Original WoW 3.3.5a / build 12340 / Interface 30300 / Lua 5.1. Verzió: 0.2.5.
 
 <!-- installer-download:start -->
-**Telepíthető ZIP letöltése:** [AutoFlood-WOTLK-0.1.0-beta5.zip](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.5-RC1/AutoFlood-WOTLK-0.2.5-RC1.zip)
+**Telepíthető stabil ZIP** [AutoFlood-WOTLK-0.2.5.zip](https://github.com/mortoize/AutoFlood-WOTLK/releases/download/v0.2.5/AutoFlood-WOTLK-0.2.5.zip)
 
-[Kiadási leírás és SHA256 ellenőrzőösszeg](https://github.com/mortoize/AutoFlood-WOTLK/releases/tag/v0.1.0-beta5). Ez RC/beta prerelease; a ZIP tartós kiadási melléklet, bejelentkezés nélkül letölthető. A GitHub `releases/latest` rövidítése nem listáz prerelease-t. Az automatikus **Source code (zip)** fejlesztői forrás, nem a telepítő.
+[Kiadási leírás és SHA256-ellenőrzőösszeg](https://github.com/mortoize/AutoFlood-WOTLK/releases/tag/v0.2.5)
 <!-- installer-download:end -->
 
 
